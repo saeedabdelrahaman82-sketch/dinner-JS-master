@@ -1,0 +1,274 @@
+.w-10 {
+  width: 5%;
+  height: 5%;
+
+}
+.h-70{
+  height: 92%;
+  
+}
+
+.nav-tabs .nav-link {
+  color: #555;
+  font-weight: 500;
+  border: none !important;
+  border-bottom: 3px solid transparent !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-tabs .nav-link.active {
+  color: #ff7a00 !important;
+  border-bottom: 3px solid #ff7a00 !important;
+}
+
+.number-badge {
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bg-col-1{
+  background-color: #DBFCE7;
+  font-size: 12px;
+  color:#008235
+ ;
+}
+.bg-col-2{
+  background-color: #DBEAFE;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1447e6
+;
+}
+
+.bg-orange {
+  background-color: #ff7a00 !important;
+  color: white !important;
+}
+
+.bg-lightorange {
+  background-color: #FFF9EC;
+  border-radius: 15px;
+  height: 350px;
+  overflow: auto;
+}
+
+.bg-or {
+  background-color: #FFFCEA;
+}
+
+
+.instruction-item {
+
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+#instructions{
+      height: 350px;
+
+}
+#nutrition{
+      height: 350px;
+
+}
+#chefnotes{
+      height: 350px;
+
+}
+
+
+.step-number {
+  background-color: #ff7a00;
+  color: white;
+  font-weight: bold;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 14px;
+  font-size: 17px;
+}
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.nutri-item {
+    background: #f7f9fb;
+    padding: 16px 20px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 16px;
+}
+
+.nutri-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.nutri-label {
+    flex: 1;
+    color: #555;
+}
+
+.nutri-value {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.bg-orange-light { background: #ffe9d2; color: #ff7a00; }
+.bg-blue-light   { background: #dff1ff; color: #3c82ff; }
+.bg-yellow-light { background: #fff6d8; color: #d8a100; }
+.bg-red-light    { background: #ffe2e2; color: #ff5252; }
+.bg-green-light  { background: #e6f7e9; color: #28a745; }
+.bg-pink-light   { background: #ffe0f0; color: #e91e63; }
+
+.chef-tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+
+.chef-tip-item {
+  background: #fff9e6;                
+  padding: 16px 18px;
+  border-radius: 14px;                
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  border-left: 6px solid #ffb84d;     
+}
+
+.chef-tip-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;                 
+  background: #E17100;                
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.btn-recipe {
+  background: linear-gradient(90deg,#ff7a00 0%, #d9203c 100%);
+  color: #fff;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-recipe:hover {
+  background-color: #ff4a66;
+  transform: scale(1.05);
+}
+
+
+.recipe-wrapper {
+    position: relative;
+    
+}
+
+.recipe-image {
+    width: 100%;
+    display: block;
+}
+
+.recipe-info {
+    position: absolute;
+    width: 400px;
+    bottom: 10px;
+    left: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 5px 15px;
+}
+
+.stat-item:not(:last-child) {
+    border-right: 1px solid #eee;
+}
+
+.label {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.value {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+#recipe-img{
+  width: 100%;
+  height: 100%;
+  
+  object-fit: cover;
+}
+.stat-item:nth-child(1) i {
+    color: #ff6600; 
+}
+
+.stat-item:nth-child(2) i {
+    color: #0099ff; 
+}
+
+.stat-item:nth-child(3) i {
+    color: #33cc33;
+}
+
+.review-section {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(255,255,255,0.9);
+    padding: 10px 10px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+
+.Warring-tip-item {
+  background: #FEF2F2;                
+  padding: 10px 18px;
+  border-radius: 14px;             
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  border-left: 6px solid #FB2C36;     
+}
+
+

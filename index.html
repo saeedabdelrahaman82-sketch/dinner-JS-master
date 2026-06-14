@@ -1,0 +1,366 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index_style.css">
+</head>
+
+<body>
+    <section>
+        <header class="w-100">
+            <!-- Navbar -->
+            <div class="container">
+            <nav id="nav-bar" class="d-flex justify-content-between align-items-center bg-white w-100 px-4 py-2">
+                    <div class="d-flex align-items-center gap-2 w-25">
+                        <i class="fa-solid fa-utensils fs-4 bg-orange number-badge rounded-5 p-4"></i>
+                        <div>
+                            <h4 class="mb-0 fw-bold">What's For Dinner</h4>
+                            <p class="mb-0 small text-muted">Your daily meal inspiration</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 justify-content-end">
+                        <i class="fa-solid fa-bookmark fs-5"></i>
+                        <i class="fa-solid fa-clock-rotate-left fs-5"></i>
+                        <i class="fa-solid fa-gear fs-5 "></i>
+                        <div class="w-10">
+
+                            <img src="images/imgi_2_avatar-1-CwUcGkzI.jpg" class="rounded-circle img-fluid  " alt="">
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div id="home" class="pt-5 bg-or vh-100">
+                <div class="container">
+                    <div class="h-70 d-flex  justify-content-center bg-white rounded-4">
+
+
+                        
+                        <div class="recipe-wrapper col-4">
+
+                            <div class="review-section">
+                                <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+
+                                <span id="review-sec" class="review-count">4.6 (920 reviews)</span>
+                            </div>
+
+
+
+                            <img id="recipe-img" class=" recipe-image h-100 w-100 rounded-start-4"
+                                src="images/imgi_2_photo-1268901346375-23c9450c58cd.jpeg" alt="">
+                            <div
+                                class="recipe-info d-flex justify-content-around align-items-center p-3 bg-white rounded shadow-sm">
+                                <div class="stat-item text-center">
+                                    <i class="fa-solid fa-clock mb-1"></i>
+                                    <div class="label">Prep Time</div>
+                                    <div id="recipe-pr" class="value">3 min</div>
+                                </div>
+                                <div class="stat-item text-center">
+                                    <i class="fa-solid fa-fire mb-1"></i>
+                                    <div class="label">Cook Time</div>
+                                    <div id="recipe-time" class="value">12 min</div>
+                                </div>
+                                <div class="stat-item text-center">
+                                    <i class="fa-solid fa-user-group mb-1"></i>
+                                    <div class="label">Servings</div>
+                                    <div id="recipe-serv" class="value">1 people</div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <!-- Home -->
+                        <div id="home-con" class="col-md-8 p-4 ">
+
+
+
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <span id="recipe-cat-1" class=" bg-col-1 px-3 p-1 rounded-5 ">Easy</span>
+                                    <span id="recipe-cat-2" class=" bg-col-2 px-3 p-1 rounded-5 ">American</span>
+                                    <h3 id="recipe-name">Classic Beef Burger</h3>
+                                    <p id="recipe-desc">Juicy homemade burger with all the fixings</p>
+                                </div>
+                                <div>
+
+                                    <i class="fa-solid fa-bookmark fs-5 rounded-3 p-3 bg-orange-light"></i>
+                                    <i class="fa-solid fa-share-nodes rounded-3 p-3 fs-5 bg-orange-light"></i>
+
+                                </div>
+                            </div>
+                            <div>
+                                <div id="Warring">
+
+
+                                </div>
+                            </div>
+
+                            <div>
+                                <!-- Recipe Tabs -->
+                                <ul class="nav nav-tabs mb-3" id="recipeTabs" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab"
+                                            data-bs-target="#ingredients" type="button" role="tab"
+                                            aria-controls="ingredients" aria-selected="true">
+                                            <i class="fa-solid fa-list-check me-2"></i>
+                                            
+                                            Ingredients
+                                        </button>
+                                    </li>
+
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="instructions-tab" data-bs-toggle="tab"
+                                            data-bs-target="#instructions" type="button" role="tab"
+                                            aria-controls="instructions" aria-selected="false">
+                                            
+                                            <i class="fa-solid fa-book-open me-2"></i>
+                                            Instructions
+                                        </button>
+                                    </li>
+
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="nutrition-tab" data-bs-toggle="tab"
+                                            data-bs-target="#nutrition" type="button" role="tab"
+                                            aria-controls="nutrition" aria-selected="false">
+                                            <i class="fa-solid fa-chart-pie me-2"></i>
+                                            Nutrition
+                                        </button>
+                                    </li>
+
+                                    <li class="nav-item" role="presentation">
+                                        <button class="nav-link" id="chefnotes-tab" data-bs-toggle="tab"
+                                            data-bs-target="#chefnotes" type="button" role="tab"
+                                            aria-controls="chefnotes" aria-selected="false">
+                                            <i class="fa-solid fa-lightbulb me-2"></i>
+                                            Chef Tips
+                                        </button>
+                                    </li>
+                                </ul>
+
+                                
+                                <div class="tab-content" id="recipeTabsContent">
+
+                                    <!-- INGREDIENTS -->
+                                    <div class="tab-pane fade show active bg-lightorange p-3" id="ingredients"
+                                        role="tabpanel" aria-labelledby="ingredients-tab">
+
+                                        <ul id="ingredients-list" class="list-unstyled d-flex flex-column gap-3">
+                                            <li id="recipe-ing" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">1</span>
+                                                600g chicken breast, cubed
+                                            </li>
+                                            <li id="recipe-ing-2" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">2</span>
+                                                1 cup plain yogurt
+                                            </li>
+                                            <li id="recipe-ing-3" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">3</span>
+                                                2 tablespoons tikka masala paste
+                                            </li>
+                                            <li id="recipe-ing-4" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">4</span>
+                                                400ml coconut cream
+                                            </li>
+                                            <li id="recipe-ing-5" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">5</span>
+                                                1 onion, diced
+                                            </li>
+                                            <li id="recipe-ing-6" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">6</span>
+                                                4 cloves garlic, minced
+                                            </li>
+                                            <li id="recipe-ing-7" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">7</span>
+                                                2 tablespoons ginger, grated
+                                            </li>
+                                            <li id="recipe-ing-8" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">8</span>
+                                                400g canned tomatoes
+                                            </li>
+                                            <li id="recipe-ing-9" class="list-group-item d-flex align-items-center">
+                                                <span class="badge rounded-circle bg-orange me-3 number-badge">9</span>
+                                                Fresh cilantro for garnish
+                                            </li>
+                                        </ul>
+
+                                    </div>
+
+                                    <!-- INSTRUCTIONS -->
+                                    <div class="tab-pane fade p-3" id="instructions" role="tabpanel"
+                                        aria-labelledby="instructions-tab">
+
+                                        <ul id="instructions-list" class="list-unstyled">
+                                            <li class="instruction-item d-flex align-items-start">
+                                                <span class="step-number">1</span>
+                                                <p class="mb-0">Marinate chicken in half the yogurt and 1 tablespoon
+                                                    tikka masala paste for at least 30 minutes.</p>
+                                            </li>
+
+                                            <li class="instruction-item d-flex align-items-start">
+                                                <span class="step-number">2</span>
+                                                <p class="mb-0">Heat oil in a large pan, cook marinated chicken
+                                                    until
+                                                    browned. Remove and set aside.</p>
+                                            </li>
+
+                                            <li class="instruction-item d-flex align-items-start">
+                                                <span class="step-number">3</span>
+                                                <p class="mb-0">In the same pan, sauté onion until soft. Add garlic
+                                                    and
+                                                    ginger, cook for 1 minute.</p>
+                                            </li>
+
+                                            <li class="instruction-item d-flex align-items-start">
+                                                <span class="step-number">4</span>
+                                                <p class="mb-0">Add remaining tikka paste and canned tomatoes.
+                                                    Simmer
+                                                    for 10 minutes.</p>
+                                            </li>
+
+                                            <li class="instruction-item d-flex align-items-start">
+                                                <span class="step-number">5</span>
+                                                <p class="mb-0">Stir in coconut cream and remaining yogurt. Add
+                                                    chicken
+                                                    back to the pan.</p>
+                                            </li>
+                                        </ul>
+
+                                    </div>
+
+                                    <!-- NUTRITION  -->
+                                    <div class="tab-pane fade p-3" id="nutrition" role="tabpanel"
+                                        aria-labelledby="nutrition-tab">
+
+                                        <ul id="nutrition-list" class="list-unstyled nutrition-grid">
+
+                                            <li class="nutri-item d-flex align-items-center">
+                                                <div class="nutri-icon bg-orange-light"><i class="fa-solid fa-fire"></i>
+                                                </div>
+                                                <span class="nutri-label flex-grow-1">Calories</span>
+                                                <span id="nutrition-1" class="nutri-value">450 kcal</span>
+                                            </li>
+
+                                            <li class="nutri-item d-flex align-items-center">
+                                                <div class="nutri-icon bg-blue-light"><i
+                                                        class="fa-solid fa-dumbbell"></i></div>
+                                                <span class="nutri-label flex-grow-1">Protein</span>
+                                                <span id="nutrition-2" class="nutri-value">38g</span>
+                                            </li>
+
+                                            <li class="nutri-item d-flex align-items-center">
+                                                <div class="nutri-icon bg-yellow-light"><i
+                                                        class="fa-solid fa-wheat-awn"></i></div>
+                                                <span class="nutri-label flex-grow-1">Carbohydrates</span>
+                                                <span id="nutrition-3" class="nutri-value">24g</span>
+                                            </li>
+
+                                            <li class="nutri-item d-flex align-items-center">
+                                                <div class="nutri-icon bg-red-light"><i class="fa-solid fa-droplet"></i>
+                                                </div>
+                                                <span class="nutri-label flex-grow-1">Fat</span>
+                                                <span id="nutrition-4" class="nutri-value">22g</span>
+                                            </li>
+
+                                            <li class="nutri-item d-flex align-items-center">
+                                                <div class="nutri-icon bg-green-light"><i
+                                                        class="fa-solid fa-seedling"></i></div>
+                                                <span class="nutri-label flex-grow-1">Fiber</span>
+                                                <span id="nutrition-5" class="nutri-value">4g</span>
+                                            </li>
+
+                                            <li class="nutri-item d-flex align-items-center">
+                                                <div class="nutri-icon bg-pink-light"><i class="fa-solid fa-cube"></i>
+                                                </div>
+                                                <span class="nutri-label flex-grow-1">Sodium</span>
+                                                <span id="nutrition-6" class="nutri-value">760mg</span>
+                                            </li>
+
+                                        </ul>
+
+                                    </div>
+
+                                    <!-- CHEF NOTES -->
+                                    <div class="tab-pane fade  p-3" id="chefnotes" role="tabpanel"
+                                        aria-labelledby="chefnotes-tab">
+                                        <ul id="chefnotes-list" class="list-unstyled chef-tips-list">
+
+                                            <li class="chef-tip-item d-flex align-items-start">
+                                                <span class="chef-tip-icon">
+                                                    <i class="fa-solid fa-check"></i>
+                                                </span>
+                                                Marinate chicken overnight for deeper flavor
+                                            </li>
+
+                                            <li class="chef-tip-item d-flex align-items-start">
+                                                <span class="chef-tip-icon">
+                                                    <i class="fa-solid fa-check"></i>
+                                                </span>
+                                                Use full-fat coconut cream for richest sauce
+                                            </li>
+
+                                            <li class="chef-tip-item d-flex align-items-start">
+                                                <span class="chef-tip-icon">
+                                                    <i class="fa-solid fa-check"></i>
+                                                </span>
+                                                Adjust spice level by varying the tikka paste amount
+                                            </li>
+
+                                            <li class="chef-tip-item d-flex align-items-start">
+                                                <span class="chef-tip-icon">
+                                                    <i class="fa-solid fa-check"></i>
+                                                </span>
+                                                Serve with naan bread and basmati rice
+                                            </li>
+
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                            
+                            <hr class="recipe-divider">
+
+                            <!-- Try Another Recipe button -->
+                            <div class="d-flex b-button">
+                                <button id="tryRecipeBtn" onclick="tryAnother()" class="btn-recipe">
+                                    <i class="fa-solid fa-arrows-rotate me-2"></i>
+                                    Try Another Recipe
+                                </button>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+        </header>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
